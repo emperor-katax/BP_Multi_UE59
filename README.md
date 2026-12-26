@@ -20,9 +20,10 @@ This application:
 
 Using:
 
-Replicated and RepNotify variables<br>
+Replicated and RepNotify variables <br>
+Event Replication <br>
 Actor Replication <br>
-GameMode <br>
+GameMode role in network game <br>
 GameInstance <br>
 
 
