@@ -15,7 +15,7 @@ This application:
 
 > Multiplayer prototype using replicated variables and events<br>
 > Using GameMode in multiplayer session <br>
-> Using Third Person template of the engine<br>
+> Using GameInstance in multiplayer session <br>
 
 
 Using:
